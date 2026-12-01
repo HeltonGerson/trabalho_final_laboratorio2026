@@ -49,8 +49,12 @@ bool saveExists(void)
  */
 void eraseSave()
 {
-    if (!saveExists())
+    mvprintw(0, 0, "HELLO\n");
+    getch();
+    if (saveExists())
+    {
         remove(SAVE_PATH);
+    }
 }
 
 /*

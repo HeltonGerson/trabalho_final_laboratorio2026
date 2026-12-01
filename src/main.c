@@ -90,9 +90,9 @@ int main(void)
 
             if (game_over)
             {
+                eraseSave();
                 if (!showGameOver())
                     break;
-                eraseSave();
             }
             else
             {
